@@ -8,7 +8,7 @@ RE-Namer renames loan documents to a consistent house naming convention. It read
 
 Windows 10/11, x64:
 
-- **[RE-Namer-1.1.0-x64-setup.exe](https://github.com/Jcodomo/re-namer/releases/latest/download/RE-Namer-1.1.0-x64-setup.exe)** (installer, recommended): installs for your user only (no admin), adds a Start menu entry, includes the OCR models, and adds RE-Namer to the File Explorer right-click menu.
+- **[RE-Namer-1.1.1-x64-setup.exe](https://github.com/Jcodomo/re-namer/releases/latest/download/RE-Namer-1.1.1-x64-setup.exe)** (installer, recommended): installs for your user only (no admin), adds a Start menu entry, includes the OCR models, and adds RE-Namer to the File Explorer right-click menu.
 - [RE-Namer.exe](https://github.com/Jcodomo/re-namer/releases/latest/download/RE-Namer.exe) (portable): run it without installing.
 
 ### Right-click menu
