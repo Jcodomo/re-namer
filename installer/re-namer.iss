@@ -2,7 +2,7 @@
 ; Build: ISCC.exe re-namer.iss  (expects ..\build\RE-Namer.exe and ..\build\models\)
 
 #define AppName "RE-Namer"
-#define AppVersion "1.0.0"
+#define AppVersion "1.1.0"
 #define AppExe "RE-Namer.exe"
 
 [Setup]

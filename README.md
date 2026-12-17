@@ -8,7 +8,7 @@ RE-Namer renames loan documents to a consistent house naming convention. It read
 
 Windows 10/11, x64:
 
-- **[RE-Namer-1.0.0-x64-setup.exe](https://github.com/Jcodomo/re-namer/releases/download/v1.0.0/RE-Namer-1.0.0-x64-setup.exe)** (installer, recommended): installs for your user only (no admin), adds a Start menu entry, includes the OCR models, and adds RE-Namer to the File Explorer right-click menu.
+- **[RE-Namer-1.1.0-x64-setup.exe](https://github.com/Jcodomo/re-namer/releases/latest/download/RE-Namer-1.1.0-x64-setup.exe)** (installer, recommended): installs for your user only (no admin), adds a Start menu entry, includes the OCR models, and adds RE-Namer to the File Explorer right-click menu.
 - [RE-Namer.exe](https://github.com/Jcodomo/re-namer/releases/latest/download/RE-Namer.exe) (portable): run it without installing.
 
 ### Right-click menu
@@ -25,3 +25,8 @@ On Windows 11 these are under **Show more options** (or Shift+F10):
 Every rename is kept in History, so it can be undone. Uninstalling removes the menu entries.
 
 Windows may show a SmartScreen warning because the program isn't code-signed. Click **More info → Run anyway**.
+
+## When a name isn't caught
+
+- **Scan again** reads the document harder: the first 3 pages at 300 DPI with both OCR engines (RapidOCR and Tesseract), enlarging small photos first.
+- **Ask Claude** asks [Claude Code](https://claude.com/claude-code) on your PC, using your own Claude sign-in (no API key). Claude sees the loan folder name, the file name, the text read from the document and your `rules.md`. Its suggestion is run back through the same rules, so house naming and "leave alone" patterns still apply, and it always waits for your approval.
